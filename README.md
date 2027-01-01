@@ -288,6 +288,7 @@ Only for systems you own or are explicitly authorized to test.
 - [RapidAPI (Paw)](https://paw.cloud/) - For Mac is a full-featured HTTP client that lets you test and describe the APIs you build or consume.
 - [Voiden](https://voiden.md/) - Offline markdown based API client.
 - [Yaak](https://yaak.app/) - API client for modern developers, Call REST, GraphQL, SSE, and gRPC APIs from a simple and intuitive app.
+- [har-kit](https://github.com/vovanmix-oss/har-kit) - Zero-dependency TypeScript HAR 1.2 validator, PII/secret sanitizer, and trace analyzer (drop-in replacement for deprecated `har-validator`).
 
 ## API testing and mocking
 
